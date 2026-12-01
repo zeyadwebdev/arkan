@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl" data-theme="light">
+<html lang="ar" dir="rtl" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -168,6 +168,10 @@ h2,.hero p,.ab li,.pj h3,.sh p,.ab p,.lg,.stats div{transform-origin:right cente
 input:hover,select:hover,textarea:hover,label:hover{scale:1.03}form:hover{scale:1.02}
 .pj em:hover{scale:1.2}.pj h3:hover{scale:1.06}.sv svg:hover{scale:1.25;rotate:-6deg}footer .w>span:hover{scale:1.05}.tg span:hover{scale:1.2}}
 @media(hover:none){.btn:active,.sv article:active,.pj figure:active,.st div:active,.wa:active{scale:1.05}}
+/* no sideways scroll */
+html,body{overflow-x:hidden;overflow-x:clip;max-width:100%}
+main,footer{overflow-x:clip}
+@media(max-width:900px){h1{line-height:1.25}}
 /* responsive */
 @media(min-width:1800px){body{font-size:19px}.hd{height:88px}}
 @media(max-width:600px){.rv.r{--tx:60px}.rv.l{--tx:-60px}}
@@ -276,8 +280,8 @@ input:hover,select:hover,textarea:hover,label:hover{scale:1.03}form:hover{scale:
 var r=document.documentElement,msg="أهلاً أركان، عايز أستفسر عن مشروع.";
 function wa(t){return"https://wa.me/?text="+encodeURIComponent(t||msg)}
 document.querySelectorAll(".wl").forEach(function(a){a.href=wa();a.target="_blank";a.rel="noopener"});
-try{var s=localStorage.getItem("ark-theme");if(s)r.dataset.theme=s}catch(e){}
-document.getElementById("th").onclick=function(){var d=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=d;try{localStorage.setItem("ark-theme",d)}catch(e){}};
+try{var s=localStorage.getItem("ark-theme2");if(s)r.dataset.theme=s}catch(e){}
+document.getElementById("th").onclick=function(){var d=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=d;try{localStorage.setItem("ark-theme2",d)}catch(e){}};
 var nv=document.getElementById("nv");
 document.getElementById("mb").onclick=function(){nv.classList.toggle("on")};
 nv.onclick=function(){nv.classList.remove("on")};
